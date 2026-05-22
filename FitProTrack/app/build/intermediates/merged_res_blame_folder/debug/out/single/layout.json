@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/fragment_workout.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_workout.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/fragment_progress.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_progress.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/dialog_add_exercise.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/dialog_add_exercise.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/fragment_profile.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/fragment_home.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-mergeDebugResources-52:/layout/item_workout.xml",
+        "source": "com.fittrackpro.app-main-55:/layout/item_workout.xml"
+    }
+]

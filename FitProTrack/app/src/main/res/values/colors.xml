@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#1DB954</color>
+    <color name="dark_background">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted_text">#BDBDBD</color>
+    <color name="error_red">#CF6679</color>
+</resources>

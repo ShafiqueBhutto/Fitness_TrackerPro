@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_background">#1E1E1E</color>
+    <color name="dark_background">#121212</color>
+    <color name="error_red">#CF6679</color>
+    <color name="muted_text">#BDBDBD</color>
+    <color name="primary_green">#1DB954</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_exercise">Add Exercise</string>
+    <string name="age">Age</string>
+    <string name="app_name">FitTrackPro</string>
+    <string name="body_weight_kg">Body Weight (kg)</string>
+    <string name="calories">Calories</string>
+    <string name="cancel">Cancel</string>
+    <string name="daily_calorie_goal">Daily calorie goal</string>
+    <string name="daily_water_intake">Daily Water Intake</string>
+    <string name="exercise_deleted">Exercise deleted</string>
+    <string name="exercise_name">Exercise name</string>
+    <string name="exercise_name_required">Exercise name is required</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="home">Home</string>
+    <string name="log_today_weight">Log Today\'s Weight</string>
+    <string name="motivational_quote">Small steps every day become powerful results.</string>
+    <string name="name">Name</string>
+    <string name="no_exercises">No exercises logged today. Tap + to add one.</string>
+    <string name="no_weight_entries">No weight entries yet.</string>
+    <string name="profile">Profile</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="progress">Progress</string>
+    <string name="reps">Reps</string>
+    <string name="rest_complete_message">60 seconds are up. Time for the next set.</string>
+    <string name="rest_complete_title">Rest complete</string>
+    <string name="rest_timer_channel">Rest Timer</string>
+    <string name="save">Save</string>
+    <string name="sets">Sets</string>
+    <string name="start_rest_timer">Start Rest Timer</string>
+    <string name="today_summary">Today\'s Summary</string>
+    <string name="total_workouts_this_week">Total Workouts This Week</string>
+    <string name="valid_weight_required">Enter a valid weight</string>
+    <string name="water">Water</string>
+    <string name="water_progress">%1$d/8 cups</string>
+    <string name="water_progress_empty">0/8 cups</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="workout_log">Workout Log</string>
+    <string name="workouts_done">Workouts Done</string>
+    <style name="Theme.FitTrackPro" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/dark_background</item>
+        <item name="colorSecondary">@color/primary_green</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:navigationBarColor">@color/card_background</item>
+        <item name="android:statusBarColor">@color/dark_background</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/drawable_ic_dumbbell.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/drawable/ic_dumbbell.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_fragment_home.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_fragment_profile.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_dialog_add_exercise.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/dialog_add_exercise.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_fragment_progress.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_progress.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_activity_main.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_item_workout.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/item_workout.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/layout_fragment_workout.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/layout/fragment_workout.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/navigation_nav_graph.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.fittrackpro.app-merged_res-53:/drawable_card_background.xml.flat",
+        "source": "com.fittrackpro.app-main-55:/drawable/card_background.xml"
+    }
+]
